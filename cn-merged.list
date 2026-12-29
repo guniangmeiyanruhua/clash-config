@@ -148,8 +148,10 @@ DOMAIN-SUFFIX,123294.com
 DOMAIN-SUFFIX,123624.com
 DOMAIN-SUFFIX,123641.com
 DOMAIN-SUFFIX,12365auto.com
+DOMAIN-SUFFIX,123684.com
 DOMAIN-SUFFIX,123842.com
 DOMAIN-SUFFIX,123860.com
+DOMAIN-SUFFIX,123865.com
 DOMAIN-SUFFIX,123912.com
 DOMAIN-SUFFIX,123952.com
 DOMAIN-SUFFIX,123957.com
@@ -770,6 +772,7 @@ DOMAIN-SUFFIX,appchina.com
 DOMAIN-SUFFIX,appeeres.com
 DOMAIN-SUFFIX,appinn.com
 DOMAIN-SUFFIX,appjiagu.com
+DOMAIN-SUFFIX,appldnld.g.aaplimg.com
 DOMAIN-SUFFIX,applogcdn.com
 DOMAIN-SUFFIX,applysquare.com
 DOMAIN-SUFFIX,applysquare.net
@@ -1355,6 +1358,7 @@ DOMAIN-SUFFIX,cdntips.com
 DOMAIN-SUFFIX,cdntips.net
 DOMAIN-SUFFIX,cdrcb.com
 DOMAIN-SUFFIX,cdrcbank.com
+DOMAIN-SUFFIX,cds-cdn.v.aaplimg.com
 DOMAIN-SUFFIX,cdut.top
 DOMAIN-SUFFIX,ceair.com
 DOMAIN-SUFFIX,cebbank.com
@@ -2090,6 +2094,7 @@ DOMAIN-SUFFIX,douyu.tv
 DOMAIN-SUFFIX,douyuscdn.com
 DOMAIN-SUFFIX,douyutv.com
 DOMAIN-SUFFIX,downcc.com
+DOMAIN-SUFFIX,download.windowsupdate.com
 DOMAIN-SUFFIX,downxia.com
 DOMAIN-SUFFIX,downyi.com
 DOMAIN-SUFFIX,dpfile.com
@@ -3162,6 +3167,7 @@ DOMAIN-SUFFIX,instreet.com
 DOMAIN-SUFFIX,intsig.com
 DOMAIN-SUFFIX,intsig.net
 DOMAIN-SUFFIX,ioppo.net
+DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com
 DOMAIN-SUFFIX,iot-tencent.com
 DOMAIN-SUFFIX,iotronic.tech
 DOMAIN-SUFFIX,ip138.com
@@ -4473,6 +4479,7 @@ DOMAIN-SUFFIX,originalvod.com
 DOMAIN-SUFFIX,osbdf.com
 DOMAIN-SUFFIX,oschina.net
 DOMAIN-SUFFIX,oshwhub.com
+DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com
 DOMAIN-SUFFIX,ottcn.com
 DOMAIN-SUFFIX,oupeng.com
 DOMAIN-SUFFIX,ourbits.club
@@ -5220,6 +5227,7 @@ DOMAIN-SUFFIX,sursung.com
 DOMAIN-SUFFIX,suu-fun.com
 DOMAIN-SUFFIX,suufun.com
 DOMAIN-SUFFIX,suzuki-china.com
+DOMAIN-SUFFIX,swcdn.g.aaplimg.com
 DOMAIN-SUFFIX,swhysc.com
 DOMAIN-SUFFIX,swsmu.com
 DOMAIN-SUFFIX,sxcxldjy.com
@@ -19950,7 +19958,6 @@ IP-CIDR,164.52.96.0/23
 IP-CIDR,165.101.208.0/23
 IP-CIDR,165.101.70.0/24
 IP-CIDR,165.101.70.0/24,no-resolve
-IP-CIDR,165.99.4.0/24
 IP-CIDR,166.111.0.0/16
 IP-CIDR,166.111.0.0/16,no-resolve
 IP-CIDR,166.118.227.88/32
@@ -23439,6 +23446,7 @@ IP-CIDR,211.90.216.0/21
 IP-CIDR,211.90.216.0/21,no-resolve
 IP-CIDR,211.90.224.0/19
 IP-CIDR,211.90.224.0/19,no-resolve
+IP-CIDR,211.91.0.0/17
 IP-CIDR,211.91.0.0/18
 IP-CIDR,211.91.0.0/18,no-resolve
 IP-CIDR,211.91.120.0/21
