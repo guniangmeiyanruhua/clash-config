@@ -76,6 +76,9 @@ DOMAIN,qcdn.zhaomi.cn
 DOMAIN,qianfan.baidubce.com
 DOMAIN,qncdn-file.zhaomi.cn
 DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com
+DOMAIN,rh-canvas-files.xiaoyaoyou.com
+DOMAIN,rh-canvas-static.xiaoyaoyou.com
+DOMAIN,rh-images.xiaoyaoyou.com
 DOMAIN,shunjingai.oss-cn-chengdu.aliyuncs.com
 DOMAIN,spark-api-open.xf-yun.com
 DOMAIN,spark-api.xf-yun.com
@@ -3127,6 +3130,7 @@ DOMAIN-SUFFIX,eebbk.net
 DOMAIN-SUFFIX,eefcdn.com
 DOMAIN-SUFFIX,eefocus.com
 DOMAIN-SUFFIX,eeyy.com
+DOMAIN-SUFFIX,effirst.com
 DOMAIN-SUFFIX,eflycloud.com
 DOMAIN-SUFFIX,egsea.com
 DOMAIN-SUFFIX,ehaier.com
@@ -5684,6 +5688,7 @@ DOMAIN-SUFFIX,nfoservers.com
 DOMAIN-SUFFIX,nfpeople.com
 DOMAIN-SUFFIX,ngabbs.com
 DOMAIN-SUFFIX,ngacn.cc
+DOMAIN-SUFFIX,ngarihealth.com
 DOMAIN-SUFFIX,nia-teams.com
 DOMAIN-SUFFIX,nic.xin
 DOMAIN-SUFFIX,nicaifu.com
@@ -6237,6 +6242,7 @@ DOMAIN-SUFFIX,ruguoapp.com
 DOMAIN-SUFFIX,ruiwen.com
 DOMAIN-SUFFIX,rumt-zh.com
 DOMAIN-SUFFIX,runningcheese.com
+DOMAIN-SUFFIX,runninghub.cn
 DOMAIN-SUFFIX,runoob.com
 DOMAIN-SUFFIX,ruseer.com
 DOMAIN-SUFFIX,ruubypay.com
@@ -15166,7 +15172,6 @@ IP-CIDR,103.208.16.0/22
 IP-CIDR,103.208.28.0/22
 IP-CIDR,103.208.40.0/21
 IP-CIDR,103.208.48.0/22
-IP-CIDR,103.208.48.0/22,no-resolve
 IP-CIDR,103.209.112.0/22
 IP-CIDR,103.209.112.0/22,no-resolve
 IP-CIDR,103.209.136.0/22
@@ -16014,7 +16019,6 @@ IP-CIDR,103.35.104.0/22,no-resolve
 IP-CIDR,103.35.116.0/22
 IP-CIDR,103.35.180.0/22
 IP-CIDR,103.35.220.0/22
-IP-CIDR,103.35.254.0/24
 IP-CIDR,103.35.254.0/24,no-resolve
 IP-CIDR,103.35.32.0/20
 IP-CIDR,103.35.48.0/22
@@ -17602,6 +17606,7 @@ IP-CIDR,110.203.0.0/23
 IP-CIDR,110.203.0.0/23,no-resolve
 IP-CIDR,110.204.0.0/14
 IP-CIDR,110.208.0.0/12
+IP-CIDR,110.211.0.0/22
 IP-CIDR,110.211.0.0/23
 IP-CIDR,110.211.0.0/23,no-resolve
 IP-CIDR,110.218.0.0/15
@@ -20623,7 +20628,6 @@ IP-CIDR,138.113.127.0/24
 IP-CIDR,138.113.127.0/24,no-resolve
 IP-CIDR,138.113.30.0/24
 IP-CIDR,138.113.30.0/24,no-resolve
-IP-CIDR,138.113.40.0/24
 IP-CIDR,138.113.40.0/24,no-resolve
 IP-CIDR,138.113.59.0/24
 IP-CIDR,138.113.59.0/24,no-resolve
@@ -25970,7 +25974,6 @@ IP-CIDR,27.0.188.0/22
 IP-CIDR,27.0.204.0/22
 IP-CIDR,27.0.204.0/22,no-resolve
 IP-CIDR,27.0.208.0/21
-IP-CIDR,27.0.208.0/21,no-resolve
 IP-CIDR,27.0.80.0/21
 IP-CIDR,27.0.80.0/21,no-resolve
 IP-CIDR,27.103.0.0/16
